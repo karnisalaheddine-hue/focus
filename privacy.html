@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for Focus, an iOS app that collects no personal data.">
+<meta name="robots" content="index, follow">
+<title>Focus — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>html{color-scheme: light dark}body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<style>
+  :root {
+    --paper: #eef3ee;
+    --paper-raised: #e3ebe3;
+    --ink: #182019;
+    --ink-soft: #52605a;
+    --ink-faint: #7c8a83;
+    --accent: #2e6e5e;
+    --accent-soft: #dbe9e2;
+    --accent-ink: #12352c;
+    --line: #cdd9d0;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #111512;
+      --paper-raised: #1a231d;
+      --ink: #ecf2ed;
+      --ink-soft: #a9b8b0;
+      --ink-faint: #75847c;
+      --accent: #74c6ab;
+      --accent-soft: #1c2c25;
+      --accent-ink: #d7f0e5;
+      --line: #2a352d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #111512;
+    --paper-raised: #1a231d;
+    --ink: #ecf2ed;
+    --ink-soft: #a9b8b0;
+    --ink-faint: #75847c;
+    --accent: #74c6ab;
+    --accent-soft: #1c2c25;
+    --accent-ink: #d7f0e5;
+    --line: #2a352d;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px clamp(20px, 5vw, 48px);
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+  .brand .doc-kind {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 500;
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--paper-raised);
+    gap: 2px;
+  }
+  .lang-toggle button {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+    border: none;
+    background: transparent;
+    color: var(--ink-soft);
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .lang-toggle button[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--paper);
+  }
+
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: clamp(28px, 6vw, 56px) clamp(20px, 5vw, 48px) 80px;
+  }
+
+  .doc-header {
+    margin-bottom: 40px;
+  }
+  .doc-header h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    line-height: 1.12;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  .doc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    color: var(--ink-faint);
+  }
+  .doc-meta strong { color: var(--ink-soft); font-weight: 600; }
+
+  .summary-card {
+    margin-top: 24px;
+    padding: 18px 20px;
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
+    border-radius: 10px;
+    color: var(--accent-ink);
+    font-size: 0.94rem;
+  }
+  .summary-card p { margin: 0; }
+  .summary-card p + p { margin-top: 8px; }
+
+  section.clause {
+    padding: 30px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  section.clause:last-of-type { border-bottom: none; }
+
+  .clause-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .clause-num {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    color: var(--accent);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  section.clause p { margin: 0 0 12px; max-width: 62ch; color: var(--ink); }
+  section.clause p:last-child { margin-bottom: 0; }
+  section.clause ul { margin: 0 0 12px; padding-left: 1.3em; max-width: 62ch; }
+  section.clause li { margin-bottom: 6px; }
+  section.clause li:last-child { margin-bottom: 0; }
+
+  .not-collected {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .chip {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    background: var(--paper-raised);
+  }
+  .chip::before { content: "— "; color: var(--ink-faint); }
+
+  .legal-note {
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-left: 2px solid var(--accent);
+    background: var(--paper-raised);
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    border-radius: 0 8px 8px 0;
+  }
+
+  footer {
+    margin-top: 20px;
+    padding-top: 24px;
+    font-size: 0.82rem;
+    color: var(--ink-faint);
+  }
+  footer a { color: var(--ink-soft); }
+
+  [hidden] { display: none !important; }
+
+  @media (max-width: 520px) {
+    .masthead { padding: 14px 18px; }
+    .brand .doc-kind { display: none; }
+  }
+</style>
+
+<div class="masthead">
+  <div class="brand">Focus <span class="doc-kind">Privacy Policy</span></div>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <button type="button" id="btn-fr" aria-pressed="true" onclick="setLang('fr')">FR</button>
+    <button type="button" id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+  </div>
+</div>
+
+<main>
+
+  <!-- ===================== FRANÇAIS ===================== -->
+  <div id="lang-fr" lang="fr">
+    <div class="doc-header">
+      <h1>Politique de confidentialité — Focus</h1>
+      <div class="doc-meta">
+        <span>Entrée en vigueur : <strong>4 septembre 2026</strong></span>
+        <span>Contact : <strong><a href="mailto:karnisalaheddine@gmail.com">karnisalaheddine@gmail.com</a></strong></span>
+      </div>
+      <div class="summary-card">
+        <p><strong>En une phrase :</strong> Focus ne collecte aucune donnée personnelle, ne se connecte à aucun serveur et ne partage rien avec qui que ce soit. Tout ce que l'app enregistre reste sur ton appareil.</p>
+      </div>
+    </div>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">01</span><h2>Ce que Focus enregistre</h2></div>
+      <p>Focus enregistre localement, sur ton appareil uniquement, les données nécessaires au fonctionnement de l'app :</p>
+      <ul>
+        <li>le temps de concentration cumulé (minuteur de focus) ;</li>
+        <li>tes meilleurs scores et l'historique de tes sessions par exercice (date, score, et pour certains exercices une mesure de précision ou de biais temporel) ;</li>
+        <li>le nombre d'étoiles gagnées (mode enfant) ;</li>
+        <li>ton objectif choisi à l'installation et si le mode enfant est activé.</li>
+      </ul>
+      <p>Ces données sont stockées avec <code>UserDefaults</code>, le mécanisme de stockage local d'iOS. Elles ne transitent jamais par un réseau et Focus ne dispose d'aucun serveur pour les recevoir.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">02</span><h2>Ce que Focus ne collecte pas</h2></div>
+      <p>Aucun compte n'est requis pour utiliser Focus. L'app ne demande et ne collecte aucune des données suivantes :</p>
+      <div class="not-collected">
+        <span class="chip">identité ou coordonnées</span>
+        <span class="chip">localisation</span>
+        <span class="chip">contacts</span>
+        <span class="chip">photos ou caméra</span>
+        <span class="chip">identifiants publicitaires</span>
+        <span class="chip">données de navigation tierces</span>
+      </div>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">03</span><h2>Outils tiers et suivi</h2></div>
+      <p>Focus n'intègre aucun kit d'analyse, aucun SDK publicitaire et aucun outil de suivi. Aucune donnée n'est vendue, louée ou partagée avec un tiers, à aucune fin, y compris publicitaire.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">04</span><h2>Notifications</h2></div>
+      <p>Focus peut envoyer une notification locale à la fin d'une session de concentration, uniquement si tu en donnes l'autorisation. Cette notification est générée directement sur ton appareil — aucun service d'envoi externe n'est utilisé. Tu peux retirer cette autorisation à tout moment dans Réglages → Notifications.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">05</span><h2>Achats intégrés</h2></div>
+      <p>Les abonnements et achats premium sont traités entièrement par Apple via StoreKit. Focus ne voit, ne reçoit et ne stocke jamais tes informations de paiement — elles restent gérées par ton identifiant Apple, selon la politique de confidentialité d'Apple.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">06</span><h2>Mode enfant</h2></div>
+      <p>Le mode enfant simplifie l'interface et les mesures affichées, mais ne collecte aucune donnée supplémentaire sur l'enfant qui l'utilise. Un contrôle parental (une question de calcul simple) protège l'accès aux achats et aux réglages, conformément aux règles 1.3 et 5.1.4 de l'App Store.</p>
+      <div class="legal-note">Ce document décrit le fonctionnement réel de l'app à la date indiquée ci-dessus, mais ne constitue pas un avis juridique. La classification finale (catégorie « Kids », conformité COPPA le cas échéant) dépend du questionnaire d'App Store Connect et, idéalement, d'une vérification par un professionnel du droit avant la soumission.</div>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">07</span><h2>Suppression de tes données</h2></div>
+      <p>Comme aucune donnée ne quitte ton appareil, il n'existe aucun compte ni serveur où en demander la suppression. Désinstaller Focus efface définitivement toutes les données enregistrées localement.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">08</span><h2>Modifications de cette politique</h2></div>
+      <p>Si cette politique change, la date d'entrée en vigueur en haut de cette page sera mise à jour. Les changements significatifs seront annoncés dans les notes de version de l'app.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">09</span><h2>Contact</h2></div>
+      <p>Pour toute question sur cette politique, écris à <a href="mailto:karnisalaheddine@gmail.com">karnisalaheddine@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      Focus est développée par un développeur indépendant. Cette page est publiée à l'adresse indiquée dans App Store Connect comme URL de politique de confidentialité.
+    </footer>
+  </div>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <div id="lang-en" lang="en" hidden>
+    <div class="doc-header">
+      <h1>Focus — Privacy Policy</h1>
+      <div class="doc-meta">
+        <span>Effective: <strong>September 4, 2026</strong></span>
+        <span>Contact: <strong><a href="mailto:karnisalaheddine@gmail.com">karnisalaheddine@gmail.com</a></strong></span>
+      </div>
+      <div class="summary-card">
+        <p><strong>In one sentence:</strong> Focus collects no personal data, connects to no server, and shares nothing with anyone. Everything the app records stays on your device.</p>
+      </div>
+    </div>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">01</span><h2>What Focus records</h2></div>
+      <p>Focus records the following, locally on your device only, to make the app work:</p>
+      <ul>
+        <li>cumulative focus time (the focus timer);</li>
+        <li>your high scores and session history per exercise (date, score, and for some exercises an accuracy or time-bias measurement);</li>
+        <li>the number of stars earned (Kid Mode);</li>
+        <li>the goal you chose during setup, and whether Kid Mode is on.</li>
+      </ul>
+      <p>This data is stored with <code>UserDefaults</code>, iOS's on-device local storage mechanism. It never travels over a network, and Focus has no server to receive it.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">02</span><h2>What Focus does not collect</h2></div>
+      <p>No account is required to use Focus. The app does not request or collect any of the following:</p>
+      <div class="not-collected">
+        <span class="chip">identity or contact details</span>
+        <span class="chip">location</span>
+        <span class="chip">contacts</span>
+        <span class="chip">photos or camera</span>
+        <span class="chip">advertising identifiers</span>
+        <span class="chip">third-party browsing data</span>
+      </div>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">03</span><h2>Third parties &amp; tracking</h2></div>
+      <p>Focus includes no analytics kit, no advertising SDK, and no tracking tool. No data is sold, rented, or shared with any third party, for any purpose, including advertising.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">04</span><h2>Notifications</h2></div>
+      <p>Focus can send a local notification when a focus session ends, only if you grant permission. The notification is generated directly on your device — no external delivery service is used. You can revoke this permission anytime in Settings → Notifications.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">05</span><h2>In-app purchases</h2></div>
+      <p>Subscriptions and premium purchases are handled entirely by Apple through StoreKit. Focus never sees, receives, or stores your payment information — it stays managed by your Apple ID, under Apple's own privacy policy.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">06</span><h2>Kid Mode</h2></div>
+      <p>Kid Mode simplifies the interface and the metrics shown, but does not collect any additional data about the child using it. A parental gate (a simple math question) protects access to purchases and settings, in line with App Store rules 1.3 and 5.1.4.</p>
+      <div class="legal-note">This document describes how the app actually works as of the date above, but is not legal advice. Final classification (Kids Category, COPPA applicability where relevant) depends on the App Store Connect questionnaire and, ideally, review by a legal professional before submission.</div>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">07</span><h2>Deleting your data</h2></div>
+      <p>Since no data ever leaves your device, there is no account or server to request deletion from. Uninstalling Focus permanently erases all locally stored data.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">08</span><h2>Changes to this policy</h2></div>
+      <p>If this policy changes, the effective date at the top of this page will be updated. Meaningful changes will be announced in the app's release notes.</p>
+    </section>
+
+    <section class="clause">
+      <div class="clause-head"><span class="clause-num">09</span><h2>Contact</h2></div>
+      <p>For any question about this policy, write to <a href="mailto:karnisalaheddine@gmail.com">karnisalaheddine@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      Focus is built by an independent developer. This page is published at the address listed in App Store Connect as the Privacy Policy URL.
+    </footer>
+  </div>
+
+</main>
+
+<script>
+  function setLang(lang) {
+    var isFr = lang === 'fr';
+    document.getElementById('lang-fr').hidden = !isFr;
+    document.getElementById('lang-en').hidden = isFr;
+    document.getElementById('btn-fr').setAttribute('aria-pressed', String(isFr));
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(!isFr));
+    document.documentElement.setAttribute('lang', lang);
+  }
+</script>
+</body>
+</html>

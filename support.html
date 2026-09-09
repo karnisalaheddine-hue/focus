@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Support page for Focus: contact, purchases, subscription and privacy questions.">
+<meta name="robots" content="index, follow">
+<title>Focus — Support</title>
+<style>html{color-scheme: light dark}body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+  :root {
+    --paper: #eef3ee;
+    --paper-raised: #e3ebe3;
+    --ink: #182019;
+    --ink-soft: #52605a;
+    --ink-faint: #7c8a83;
+    --accent: #2e6e5e;
+    --accent-soft: #dbe9e2;
+    --accent-ink: #12352c;
+    --line: #cdd9d0;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #111512;
+      --paper-raised: #1a231d;
+      --ink: #ecf2ed;
+      --ink-soft: #a9b8b0;
+      --ink-faint: #75847c;
+      --accent: #74c6ab;
+      --accent-soft: #1c2c25;
+      --accent-ink: #d7f0e5;
+      --line: #2a352d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #111512;
+    --paper-raised: #1a231d;
+    --ink: #ecf2ed;
+    --ink-soft: #a9b8b0;
+    --ink-faint: #75847c;
+    --accent: #74c6ab;
+    --accent-soft: #1c2c25;
+    --accent-ink: #d7f0e5;
+    --line: #2a352d;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px clamp(20px, 5vw, 48px);
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+  .brand .doc-kind {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 500;
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    background: var(--paper-raised);
+    gap: 2px;
+  }
+  .lang-toggle button {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+    border: none;
+    background: transparent;
+    color: var(--ink-soft);
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .lang-toggle button[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--paper);
+  }
+
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: clamp(28px, 6vw, 56px) clamp(20px, 5vw, 48px) 80px;
+  }
+
+  .doc-header { margin-bottom: 32px; }
+  .doc-header h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    line-height: 1.12;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  .doc-header .lede {
+    margin: 0;
+    max-width: 58ch;
+    color: var(--ink-soft);
+    font-size: 1.02rem;
+  }
+
+  .contact-card {
+    margin-top: 26px;
+    padding: 20px 22px;
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
+    border-radius: 10px;
+    color: var(--accent-ink);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .contact-card .label {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    opacity: 0.75;
+  }
+  .contact-card .addr {
+    font-family: var(--mono);
+    font-size: clamp(0.95rem, 3.4vw, 1.12rem);
+    font-weight: 500;
+    word-break: break-all;
+  }
+  .contact-card .addr a { color: inherit; }
+  .contact-card .note { margin: 0; font-size: 0.88rem; opacity: 0.85; }
+
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    margin-top: 22px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .facts div {
+    background: var(--paper);
+    padding: 13px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .facts dt {
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0;
+  }
+  .facts dd {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .group { margin-top: 44px; }
+  .group > h2 {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin: 0 0 4px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .qa { padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .qa:last-child { border-bottom: none; padding-bottom: 4px; }
+  .qa h3 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.18rem;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  .qa p { margin: 0 0 12px; max-width: 62ch; }
+  .qa p:last-child { margin-bottom: 0; }
+  .qa ol, .qa ul { margin: 0 0 12px; padding-left: 1.3em; max-width: 62ch; }
+  .qa li { margin-bottom: 6px; }
+  .qa li:last-child { margin-bottom: 0; }
+  .qa code {
+    font-family: var(--mono);
+    font-size: 0.86em;
+    background: var(--paper-raised);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  .path {
+    font-family: var(--mono);
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+    background: var(--paper-raised);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 8px 11px;
+    display: inline-block;
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .aside {
+    margin-top: 12px;
+    padding: 13px 16px;
+    border-left: 2px solid var(--accent);
+    background: var(--paper-raised);
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    border-radius: 0 8px 8px 0;
+  }
+  .aside p { margin: 0; }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 0.82rem;
+    color: var(--ink-faint);
+  }
+  footer a { color: var(--ink-soft); }
+
+  [hidden] { display: none !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+
+  @media (max-width: 520px) {
+    .masthead { padding: 14px 18px; }
+    .brand .doc-kind { display: none; }
+  }
+</style>
+
+<div class="masthead">
+  <div class="brand">Focus <span class="doc-kind">Assistance / Support</span></div>
+  <div class="lang-toggle" role="group" aria-label="Langue / Language">
+    <button type="button" id="btn-fr" aria-pressed="true" onclick="setLang('fr')">FR</button>
+    <button type="button" id="btn-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+  </div>
+</div>
+
+<main>
+
+  <!-- ===================== FRANÇAIS ===================== -->
+  <div id="lang-fr" lang="fr">
+    <div class="doc-header">
+      <h1>Assistance — Focus</h1>
+      <p class="lede">Focus est développée par une seule personne. Écris-moi directement : il n'y a ni formulaire, ni ticket, ni robot entre toi et la réponse.</p>
+
+      <div class="contact-card">
+        <span class="label">Écrire au développeur</span>
+        <span class="addr"><a href="mailto:karnisalaheddine@gmail.com">karnisalaheddine@gmail.com</a></span>
+        <p class="note">Réponse sous 2 à 3 jours ouvrés. Pour un bug, indique ton modèle d'iPhone, ta version d'iOS et ce que tu faisais juste avant — ça fait gagner un aller-retour.</p>
+      </div>
+
+      <dl class="facts">
+        <div><dt>Compatibilité</dt><dd>iPhone, iOS 17 ou plus</dd></div>
+        <div><dt>Gratuit</dt><dd>3 exercices sur 6</dd></div>
+        <div><dt>Premium</dt><dd>1,99 $/mois · 17,99 $/an · 24,99 $ à vie</dd></div>
+      </dl>
+    </div>
+
+    <div class="group">
+      <h2>Achats et abonnement</h2>
+
+      <div class="qa">
+        <h3>J'ai déjà payé, mais l'app me redemande de payer</h3>
+        <p>Ça arrive après une réinstallation ou sur un nouvel iPhone. Ouvre l'écran premium et appuie sur <strong>Restaurer mes achats</strong>, en bas. Tes achats sont rattachés à ton identifiant Apple, pas à l'app.</p>
+        <p>Si rien ne se passe : vérifie que tu es connecté avec le <em>même</em> identifiant Apple que lors de l'achat (Réglages → ton nom, tout en haut de l'écran).</p>
+      </div>
+
+      <div class="qa">
+        <h3>Comment annuler mon abonnement</h3>
+        <p>L'annulation se fait chez Apple, pas dans Focus — je n'ai aucun moyen d'y toucher de mon côté.</p>
+        <p class="path">Réglages → ton nom → Abonnements → Focus → Annuler l'abonnement</p>
+        <p>Tu gardes l'accès premium jusqu'à la fin de la période déjà payée. Pour un remboursement, ça passe aussi par Apple : <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Ce que débloque le premium</h3>
+        <p>Trois exercices supplémentaires (Flèches Focus, Table de Schulte, Memory Matrix), l'historique complet de tes sessions, et le minuteur de concentration. Les trois exercices gratuits le restent, sans limite de temps ni de nombre de parties.</p>
+        <p>L'achat « à vie » est un paiement unique, sans renouvellement.</p>
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>L'app au quotidien</h2>
+
+      <div class="qa">
+        <h3>Le minuteur ne me prévient pas quand la session est finie</h3>
+        <p>Focus envoie une notification locale à la fin d'une session, mais seulement si tu l'as autorisée.</p>
+        <p class="path">Réglages → Focus → Notifications → Autoriser les notifications</p>
+        <p>Vérifie aussi que le mode Concentration ou « Ne pas déranger » n'est pas actif : il masque la notification sans la supprimer.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Mes scores ne sont pas ceux que j'attendais</h3>
+        <p>C'est normal, surtout sur <em>Le Temps Aveugle</em>. Cet exercice mesure l'écart entre la durée que tu crois avoir laissé passer et la durée réelle — cet écart est souvent large au début, et c'est l'information utile, pas un échec.</p>
+        <p>Focus ne prétend jamais que tes résultats s'améliorent. Il affiche tes mesures brutes et l'heure de la journée où elles sont les meilleures ; l'interprétation te revient.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Le mode enfant et le contrôle parental</h3>
+        <p>Le mode enfant simplifie l'interface et remplace les scores par des étoiles, gagnées à chaque exercice terminé et jamais perdues. Une question de calcul simple protège l'accès aux réglages et aux achats.</p>
+        <p>Pour en sortir ou le réactiver : ouvre les réglages de l'app depuis l'icône de profil, en haut à droite de l'écran d'accueil.</p>
+      </div>
+
+      <div class="qa">
+        <h3>L'app plante ou un exercice reste bloqué</h3>
+        <p>Ferme complètement Focus (glisse vers le haut depuis le bas de l'écran, puis balaye la vignette de l'app) et rouvre-la. Si ça se reproduit, écris-moi avec le nom de l'exercice concerné — c'est le genre de bug que je corrige vite quand je sais où regarder.</p>
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>Données et vie privée</h2>
+
+      <div class="qa">
+        <h3>Où sont stockées mes données</h3>
+        <p>Sur ton iPhone, et nulle part ailleurs. Focus n'a pas de compte, pas de serveur, pas de publicité et aucun outil de suivi. Tes scores, ton historique et ton temps de concentration ne quittent jamais l'appareil.</p>
+        <p>Le détail complet est dans la <a href="privacy.html">politique de confidentialité</a>.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Comment supprimer mes données</h3>
+        <p>Désinstalle l'app : tout ce qu'elle avait enregistré disparaît avec elle. Il n'y a pas de compte à fermer ni de demande à m'envoyer, puisque je n'ai jamais eu accès à quoi que ce soit.</p>
+        <div class="aside">
+          <p>Attention : la désinstallation efface aussi ton historique et tes étoiles, définitivement. Tes achats, eux, restent récupérables avec « Restaurer mes achats ».</p>
+        </div>
+      </div>
+
+      <div class="qa">
+        <h3>Signaler un bug ou proposer une idée</h3>
+        <p>Les deux vont à la même adresse. Les demandes de fonctionnalités sont lues, même quand elles ne sont pas retenues — Focus reste volontairement petite, et chaque ajout doit gagner sa place.</p>
+      </div>
+    </div>
+
+    <footer>
+      Focus est un outil d'entraînement et de mesure. Ce n'est ni un dispositif médical, ni un diagnostic, et il ne remplace pas l'accompagnement d'un professionnel.<br>
+      Voir aussi la <a href="privacy.html">politique de confidentialité</a>.
+    </footer>
+  </div>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <div id="lang-en" lang="en" hidden>
+    <div class="doc-header">
+      <h1>Focus — Support</h1>
+      <p class="lede">Focus is made by one person. Email me directly — there's no form, no ticket queue and no bot between you and the answer.</p>
+
+      <div class="contact-card">
+        <span class="label">Email the developer</span>
+        <span class="addr"><a href="mailto:karnisalaheddine@gmail.com">karnisalaheddine@gmail.com</a></span>
+        <p class="note">Replies within 2–3 business days. For a bug, include your iPhone model, your iOS version and what you were doing just before — it saves a round trip.</p>
+      </div>
+
+      <dl class="facts">
+        <div><dt>Requires</dt><dd>iPhone, iOS 17 or later</dd></div>
+        <div><dt>Free</dt><dd>3 of 6 exercises</dd></div>
+        <div><dt>Premium</dt><dd>$1.99/mo · $17.99/yr · $24.99 lifetime</dd></div>
+      </dl>
+    </div>
+
+    <div class="group">
+      <h2>Purchases and subscription</h2>
+
+      <div class="qa">
+        <h3>I already paid, but the app is asking me to pay again</h3>
+        <p>This happens after a reinstall or on a new iPhone. Open the premium screen and tap <strong>Restore purchases</strong> at the bottom. Purchases are tied to your Apple Account, not to the app.</p>
+        <p>If nothing happens, check that you're signed in with the <em>same</em> Apple Account you bought with (Settings → your name, at the very top).</p>
+      </div>
+
+      <div class="qa">
+        <h3>How to cancel your subscription</h3>
+        <p>Cancelling happens on Apple's side, not inside Focus — I have no way to touch it from here.</p>
+        <p class="path">Settings → your name → Subscriptions → Focus → Cancel Subscription</p>
+        <p>You keep premium access until the end of the period you already paid for. Refunds also go through Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      </div>
+
+      <div class="qa">
+        <h3>What premium unlocks</h3>
+        <p>Three more exercises (Focus Arrows, Schulte Table, Memory Matrix), your full session history, and the focus timer. The three free exercises stay free, with no time limit and no cap on how often you play them.</p>
+        <p>The lifetime option is a one-time payment with no renewal.</p>
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>Using the app</h2>
+
+      <div class="qa">
+        <h3>The timer doesn't tell me when the session ends</h3>
+        <p>Focus sends a local notification when a session finishes, but only if you allowed it.</p>
+        <p class="path">Settings → Focus → Notifications → Allow Notifications</p>
+        <p>Also check that a Focus mode or Do Not Disturb isn't running: it hides the notification rather than cancelling it.</p>
+      </div>
+
+      <div class="qa">
+        <h3>My scores aren't what I expected</h3>
+        <p>That's normal, especially on <em>Time Blind</em>. The exercise measures the gap between the time you think passed and the time that actually did — that gap is usually wide at first, and it's the useful information, not a failure.</p>
+        <p>Focus never claims your results are improving. It shows your raw measurements and the time of day they're best; the interpretation is yours.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Kid Mode and the parental gate</h3>
+        <p>Kid Mode simplifies the interface and replaces scores with stars, earned for every exercise completed and never taken away. A simple arithmetic question guards access to settings and purchases.</p>
+        <p>To turn it on or off, open the app's settings from the profile icon at the top right of the home screen.</p>
+      </div>
+
+      <div class="qa">
+        <h3>The app crashes, or an exercise gets stuck</h3>
+        <p>Quit Focus completely (swipe up from the bottom of the screen, then flick the app's card away) and reopen it. If it happens again, email me with the name of the exercise — that's the kind of bug I can fix quickly once I know where to look.</p>
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>Data and privacy</h2>
+
+      <div class="qa">
+        <h3>Where your data is stored</h3>
+        <p>On your iPhone, and nowhere else. Focus has no account, no server, no ads and no tracking. Your scores, your history and your focus time never leave the device.</p>
+        <p>The full detail is in the <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+
+      <div class="qa">
+        <h3>How to delete your data</h3>
+        <p>Delete the app: everything it stored goes with it. There's no account to close and no request to send me, because I never had access to any of it.</p>
+        <div class="aside">
+          <p>Note: deleting the app also erases your history and your stars, permanently. Purchases stay recoverable through “Restore purchases”.</p>
+        </div>
+      </div>
+
+      <div class="qa">
+        <h3>Reporting a bug or suggesting an idea</h3>
+        <p>Both go to the same address. Feature requests get read even when they aren't taken up — Focus stays deliberately small, and every addition has to earn its place.</p>
+      </div>
+    </div>
+
+    <footer>
+      Focus is a training and measurement tool. It is not a medical device, not a diagnosis, and not a replacement for professional support.<br>
+      See also the <a href="privacy.html">privacy policy</a>.
+    </footer>
+  </div>
+
+</main>
+
+<script>
+  function setLang(l) {
+    document.getElementById('lang-fr').hidden = (l !== 'fr');
+    document.getElementById('lang-en').hidden = (l !== 'en');
+    document.getElementById('btn-fr').setAttribute('aria-pressed', l === 'fr');
+    document.getElementById('btn-en').setAttribute('aria-pressed', l === 'en');
+    document.documentElement.lang = l;
+  }
+  if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+</script>
+</body>
+</html>
