@@ -163,9 +163,9 @@
   }
   .contact-card .addr {
     font-family: var(--mono);
-    font-size: clamp(0.95rem, 3.4vw, 1.12rem);
+    font-size: clamp(0.82rem, 3.4vw, 1.12rem);
     font-weight: 500;
-    word-break: break-all;
+    overflow-wrap: anywhere;
   }
   .contact-card .addr a { color: inherit; }
   .contact-card .note { margin: 0; font-size: 0.88rem; opacity: 0.85; }
@@ -246,8 +246,7 @@
     padding: 8px 11px;
     display: inline-block;
     max-width: 100%;
-    overflow-x: auto;
-    white-space: nowrap;
+    line-height: 1.5;
   }
 
   .aside {
@@ -306,8 +305,8 @@
 
       <dl class="facts">
         <div><dt>Compatibilité</dt><dd>iPhone, iOS 17 ou plus</dd></div>
-        <div><dt>Gratuit</dt><dd>3 exercices sur 6</dd></div>
-        <div><dt>Premium</dt><dd>1,99 $/mois · 17,99 $/an · 24,99 $ à vie</dd></div>
+        <div><dt>Inclus</dt><dd>Minuteur et 4 exercices</dd></div>
+        <div><dt>Premium</dt><dd>17 exercices et blocage des apps</dd></div>
       </dl>
     </div>
 
@@ -316,21 +315,59 @@
 
       <div class="qa">
         <h3>J'ai déjà payé, mais l'app me redemande de payer</h3>
-        <p>Ça arrive après une réinstallation ou sur un nouvel iPhone. Ouvre l'écran premium et appuie sur <strong>Restaurer mes achats</strong>, en bas. Tes achats sont rattachés à ton identifiant Apple, pas à l'app.</p>
-        <p>Si rien ne se passe : vérifie que tu es connecté avec le <em>même</em> identifiant Apple que lors de l'achat (Réglages → ton nom, tout en haut de l'écran).</p>
+        <p>Ça arrive après une réinstallation ou sur un nouvel iPhone. Restaure tes achats :</p>
+        <p class="path">Focus → Aujourd'hui → roue dentée → Restaurer mes achats</p>
+        <p>Le même bouton est en bas de l'écran Premium. Si rien ne se passe, vérifie que ton iPhone utilise le <em>même</em> compte Apple que lors de l'achat. Tes achats sont liés à ce compte, pas à l'app.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Comment marche le pass de 3 jours</h3>
+        <p>Le pass arrive avec la version 4.0. Tu le paies une seule fois et tout est ouvert pendant 3 jours. Il ne se renouvelle pas : à la fin, rien d'autre n'est débité. Ce n'est pas un essai gratuit.</p>
+        <p>Si tu continues avec une formule, le prix du pass est retiré de ton premier mois, de ta première année ou de l'achat à vie. Ensuite, l'abonnement se renouvelle au prix normal, affiché avant l'achat.</p>
       </div>
 
       <div class="qa">
         <h3>Comment annuler mon abonnement</h3>
-        <p>L'annulation se fait chez Apple, pas dans Focus — je n'ai aucun moyen d'y toucher de mon côté.</p>
+        <p class="path">Focus → Aujourd'hui → roue dentée → Gérer mon abonnement</p>
+        <p>Ou depuis ton iPhone :</p>
         <p class="path">Réglages → ton nom → Abonnements → Focus → Annuler l'abonnement</p>
-        <p>Tu gardes l'accès premium jusqu'à la fin de la période déjà payée. Pour un remboursement, ça passe aussi par Apple : <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+        <p>Tu gardes Premium jusqu'à la fin de la période déjà payée. Les remboursements passent par Apple : <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
       </div>
 
       <div class="qa">
-        <h3>Ce que débloque le premium</h3>
-        <p>Trois exercices supplémentaires (Flèches Focus, Table de Schulte, Memory Matrix), l'historique complet de tes sessions, et le minuteur de concentration. Les trois exercices gratuits le restent, sans limite de temps ni de nombre de parties.</p>
-        <p>L'achat « à vie » est un paiement unique, sans renouvellement.</p>
+        <h3>Ce que Premium ajoute</h3>
+        <p>Le minuteur et 4 exercices sont inclus pour tous, sans limite : Constellation, Le Temps Aveugle, Mot ou Couleur et L'Intrus. Premium ouvre les 13 autres exercices et le blocage des apps.</p>
+        <p>Les prix dépendent de ton pays. Ils sont affichés dans l'app avant tout achat.</p>
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>Bloquer mes apps</h2>
+
+      <div class="qa">
+        <h3>Activer le blocage</h3>
+        <p>Cette fonction arrive avec la version 4.0 et fait partie de Premium.</p>
+        <p class="path">Focus → Minuteur → Bloquer mes apps</p>
+        <p>Accepte la demande de Temps d'écran, puis choisis les apps, catégories ou sites à fermer. Ils se ferment quand tu lances le minuteur ou un exercice, selon ton choix. En pause ou à la fin, ils se rouvrent.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Une app reste bloquée</h3>
+        <ul>
+          <li>Le temps court encore ? Ouvre Focus et mets le minuteur en pause, ou touche <strong>J'ai fini</strong>.</li>
+          <li>L'heure est passée ? Touche <strong>Continuer</strong> sur l'écran de blocage, ou ouvre simplement Focus.</li>
+          <li>Toujours bloquée ? Retire l'accès de Focus dans les réglages Temps d'écran de ton iPhone : le blocage s'arrête. Écris-moi ensuite, c'est un bug que je veux corriger.</li>
+        </ul>
+      </div>
+
+      <div class="qa">
+        <h3>Le blocage ne marche pas</h3>
+        <p>Vérifie trois choses : Focus a l'accès à Temps d'écran, au moins une app est choisie, et « Pendant le minuteur » ou « Pendant les exercices » est activé.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Focus voit-il mes apps ?</h3>
+        <p>Non. La liste est affichée par iOS, et Focus ne reçoit que des codes anonymes. Il ne connaît ni les apps choisies, ni le temps que tu y passes.</p>
       </div>
     </div>
 
@@ -338,27 +375,28 @@
       <h2>L'app au quotidien</h2>
 
       <div class="qa">
-        <h3>Le minuteur ne me prévient pas quand la session est finie</h3>
-        <p>Focus envoie une notification locale à la fin d'une session, mais seulement si tu l'as autorisée.</p>
-        <p class="path">Réglages → Focus → Notifications → Autoriser les notifications</p>
-        <p>Vérifie aussi que le mode Concentration ou « Ne pas déranger » n'est pas actif : il masque la notification sans la supprimer.</p>
+        <h3>Le minuteur ne me prévient pas à la fin</h3>
+        <p>Focus envoie une notification seulement si tu l'as autorisée.</p>
+        <p class="path">Focus → Aujourd'hui → roue dentée → Notifications</p>
+        <p>Vérifie aussi qu'un mode Concentration ou « Ne pas déranger » n'est pas actif : il peut masquer la notification.</p>
       </div>
 
       <div class="qa">
-        <h3>Mes scores ne sont pas ceux que j'attendais</h3>
-        <p>C'est normal, surtout sur <em>Le Temps Aveugle</em>. Cet exercice mesure l'écart entre la durée que tu crois avoir laissé passer et la durée réelle — cet écart est souvent large au début, et c'est l'information utile, pas un échec.</p>
-        <p>Focus ne prétend jamais que tes résultats s'améliorent. Il affiche tes mesures brutes et l'heure de la journée où elles sont les meilleures ; l'interprétation te revient.</p>
+        <h3>Que veut dire le pourcentage de mon horloge interne ?</h3>
+        <p>C'est l'écart entre une durée réelle et celle que tu reproduis. À −23 %, tu arrêtes 23 % trop tôt : pour une tâche prévue en 30 minutes, compte plutôt 37.</p>
+        <p>Un grand écart au début est courant. C'est une mesure, pas une note.</p>
       </div>
 
       <div class="qa">
         <h3>Le mode enfant et le contrôle parental</h3>
-        <p>Le mode enfant simplifie l'interface et remplace les scores par des étoiles, gagnées à chaque exercice terminé et jamais perdues. Une question de calcul simple protège l'accès aux réglages et aux achats.</p>
-        <p>Pour en sortir ou le réactiver : ouvre les réglages de l'app depuis l'icône de profil, en haut à droite de l'écran d'accueil.</p>
+        <p>Le mode enfant utilise des mots simples, un minuteur plus court et des étoiles qui ne se perdent jamais. Une multiplication protège les réglages et les achats.</p>
+        <p>Pour l'activer ou en sortir :</p>
+        <p class="path">Focus → Aujourd'hui → roue dentée → Qui utilise l'app</p>
       </div>
 
       <div class="qa">
         <h3>L'app plante ou un exercice reste bloqué</h3>
-        <p>Ferme complètement Focus (glisse vers le haut depuis le bas de l'écran, puis balaye la vignette de l'app) et rouvre-la. Si ça se reproduit, écris-moi avec le nom de l'exercice concerné — c'est le genre de bug que je corrige vite quand je sais où regarder.</p>
+        <p>Ferme complètement Focus : glisse vers le haut depuis le bas de l'écran, puis balaye la vignette de l'app. Rouvre-la ensuite. Si ça recommence, écris-moi avec le nom de l'exercice.</p>
       </div>
     </div>
 
@@ -366,22 +404,20 @@
       <h2>Données et vie privée</h2>
 
       <div class="qa">
-        <h3>Où sont stockées mes données</h3>
-        <p>Sur ton iPhone, et nulle part ailleurs. Focus n'a pas de compte, pas de serveur, pas de publicité et aucun outil de suivi. Tes scores, ton historique et ton temps de concentration ne quittent jamais l'appareil.</p>
-        <p>Le détail complet est dans la <a href="privacy.html">politique de confidentialité</a>.</p>
+        <h3>Où sont mes données</h3>
+        <p>Sur ton iPhone, et nulle part ailleurs. Focus n'a ni compte, ni serveur, ni publicité, ni outil de suivi.</p>
+        <p>Le détail est dans la <a href="privacy.html">politique de confidentialité</a>.</p>
       </div>
 
       <div class="qa">
         <h3>Comment supprimer mes données</h3>
-        <p>Désinstalle l'app : tout ce qu'elle avait enregistré disparaît avec elle. Il n'y a pas de compte à fermer ni de demande à m'envoyer, puisque je n'ai jamais eu accès à quoi que ce soit.</p>
-        <div class="aside">
-          <p>Attention : la désinstallation efface aussi ton historique et tes étoiles, définitivement. Tes achats, eux, restent récupérables avec « Restaurer mes achats ».</p>
-        </div>
+        <p>Supprime l'app : tout ce qu'elle a enregistré disparaît avec elle, y compris ton historique et tes étoiles. C'est définitif. Tes achats restent récupérables avec <strong>Restaurer mes achats</strong>.</p>
+        <p>Supprimer l'app n'annule pas ton abonnement.</p>
       </div>
 
       <div class="qa">
         <h3>Signaler un bug ou proposer une idée</h3>
-        <p>Les deux vont à la même adresse. Les demandes de fonctionnalités sont lues, même quand elles ne sont pas retenues — Focus reste volontairement petite, et chaque ajout doit gagner sa place.</p>
+        <p>Écris à la même adresse. Je lis tous les messages.</p>
       </div>
     </div>
 
@@ -405,8 +441,8 @@
 
       <dl class="facts">
         <div><dt>Requires</dt><dd>iPhone, iOS 17 or later</dd></div>
-        <div><dt>Free</dt><dd>3 of 6 exercises</dd></div>
-        <div><dt>Premium</dt><dd>$1.99/mo · $17.99/yr · $24.99 lifetime</dd></div>
+        <div><dt>Included</dt><dd>Timer and 4 exercises</dd></div>
+        <div><dt>Premium</dt><dd>17 exercises and app blocking</dd></div>
       </dl>
     </div>
 
@@ -414,22 +450,60 @@
       <h2>Purchases and subscription</h2>
 
       <div class="qa">
-        <h3>I already paid, but the app is asking me to pay again</h3>
-        <p>This happens after a reinstall or on a new iPhone. Open the premium screen and tap <strong>Restore purchases</strong> at the bottom. Purchases are tied to your Apple Account, not to the app.</p>
-        <p>If nothing happens, check that you're signed in with the <em>same</em> Apple Account you bought with (Settings → your name, at the very top).</p>
+        <h3>I already paid, but the app asks me to pay again</h3>
+        <p>This happens after a reinstall or on a new iPhone. Restore your purchases:</p>
+        <p class="path">Focus → Today → gear icon → Restore purchases</p>
+        <p>The same button is at the bottom of the Premium screen. If nothing happens, check that your iPhone uses the <em>same</em> Apple Account you bought with. Purchases are tied to that account, not to the app.</p>
       </div>
 
       <div class="qa">
-        <h3>How to cancel your subscription</h3>
-        <p>Cancelling happens on Apple's side, not inside Focus — I have no way to touch it from here.</p>
+        <h3>How the 3-day pass works</h3>
+        <p>The pass arrives with version 4.0. You pay once and everything is open for 3 days. It does not renew: when it ends, nothing else is charged. It is not a free trial.</p>
+        <p>If you continue with a plan, the price of the pass is taken off your first month, your first year or the lifetime purchase. After that, the subscription renews at the normal price, shown before you buy.</p>
+      </div>
+
+      <div class="qa">
+        <h3>How to cancel my subscription</h3>
+        <p class="path">Focus → Today → gear icon → Manage my subscription</p>
+        <p>Or from your iPhone:</p>
         <p class="path">Settings → your name → Subscriptions → Focus → Cancel Subscription</p>
-        <p>You keep premium access until the end of the period you already paid for. Refunds also go through Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+        <p>You keep Premium until the end of the period you already paid for. Refunds go through Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
       </div>
 
       <div class="qa">
-        <h3>What premium unlocks</h3>
-        <p>Three more exercises (Focus Arrows, Schulte Table, Memory Matrix), your full session history, and the focus timer. The three free exercises stay free, with no time limit and no cap on how often you play them.</p>
-        <p>The lifetime option is a one-time payment with no renewal.</p>
+        <h3>What Premium adds</h3>
+        <p>The timer and 4 exercises are included for everyone, with no limit: Constellation, Blind Timing, Word or Color and The Odd One. Premium opens the 13 other exercises and app blocking.</p>
+        <p>Prices depend on your country. They are shown in the app before any purchase.</p>
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>Blocking my apps</h2>
+
+      <div class="qa">
+        <h3>Turning on blocking</h3>
+        <p>This feature arrives with version 4.0 and is part of Premium.</p>
+        <p class="path">Focus → Timer → Block my apps</p>
+        <p>Accept the Screen Time request, then choose the apps, categories or websites to close. They close when you start the timer or an exercise, depending on your choice. When you pause or finish, they open again.</p>
+      </div>
+
+      <div class="qa">
+        <h3>An app stays blocked</h3>
+        <ul>
+          <li>Is the time still running? Open Focus and pause the timer, or tap <strong>I'm done</strong>.</li>
+          <li>Is the time over? Tap <strong>Continue</strong> on the blocking screen, or simply open Focus.</li>
+          <li>Still blocked? Remove Focus's access in your iPhone's Screen Time settings: blocking stops. Then email me, because that is a bug I want to fix.</li>
+        </ul>
+      </div>
+
+      <div class="qa">
+        <h3>Blocking doesn't work</h3>
+        <p>Check three things: Focus has access to Screen Time, at least one app is selected, and “During the timer” or “During exercises” is on.</p>
+      </div>
+
+      <div class="qa">
+        <h3>Can Focus see my apps?</h3>
+        <p>No. The list is shown by iOS, and Focus only receives anonymous codes. It knows neither which apps you chose nor how long you spend in them.</p>
       </div>
     </div>
 
@@ -437,27 +511,28 @@
       <h2>Using the app</h2>
 
       <div class="qa">
-        <h3>The timer doesn't tell me when the session ends</h3>
-        <p>Focus sends a local notification when a session finishes, but only if you allowed it.</p>
-        <p class="path">Settings → Focus → Notifications → Allow Notifications</p>
-        <p>Also check that a Focus mode or Do Not Disturb isn't running: it hides the notification rather than cancelling it.</p>
+        <h3>The timer doesn't tell me when it ends</h3>
+        <p>Focus sends a notification only if you allowed it.</p>
+        <p class="path">Focus → Today → gear icon → Notifications</p>
+        <p>Also check that a Focus mode or Do Not Disturb isn't on: it can hide the notification.</p>
       </div>
 
       <div class="qa">
-        <h3>My scores aren't what I expected</h3>
-        <p>That's normal, especially on <em>Time Blind</em>. The exercise measures the gap between the time you think passed and the time that actually did — that gap is usually wide at first, and it's the useful information, not a failure.</p>
-        <p>Focus never claims your results are improving. It shows your raw measurements and the time of day they're best; the interpretation is yours.</p>
+        <h3>What does my internal clock percentage mean?</h3>
+        <p>It is the gap between a real duration and the one you reproduce. At −23%, you stop 23% too early: for a task you plan at 30 minutes, count on 37 instead.</p>
+        <p>A wide gap at first is common. It is a measurement, not a grade.</p>
       </div>
 
       <div class="qa">
         <h3>Kid Mode and the parental gate</h3>
-        <p>Kid Mode simplifies the interface and replaces scores with stars, earned for every exercise completed and never taken away. A simple arithmetic question guards access to settings and purchases.</p>
-        <p>To turn it on or off, open the app's settings from the profile icon at the top right of the home screen.</p>
+        <p>Kid Mode uses plain words, a shorter timer and stars that are never lost. A multiplication protects settings and purchases.</p>
+        <p>To turn it on or off:</p>
+        <p class="path">Focus → Today → gear icon → Who uses the app</p>
       </div>
 
       <div class="qa">
         <h3>The app crashes, or an exercise gets stuck</h3>
-        <p>Quit Focus completely (swipe up from the bottom of the screen, then flick the app's card away) and reopen it. If it happens again, email me with the name of the exercise — that's the kind of bug I can fix quickly once I know where to look.</p>
+        <p>Quit Focus completely: swipe up from the bottom of the screen, then flick the app's card away. Then open it again. If it happens again, email me the name of the exercise.</p>
       </div>
     </div>
 
@@ -465,22 +540,20 @@
       <h2>Data and privacy</h2>
 
       <div class="qa">
-        <h3>Where your data is stored</h3>
-        <p>On your iPhone, and nowhere else. Focus has no account, no server, no ads and no tracking. Your scores, your history and your focus time never leave the device.</p>
+        <h3>Where my data is</h3>
+        <p>On your iPhone, and nowhere else. Focus has no account, no server, no ads and no tracking.</p>
         <p>The full detail is in the <a href="privacy.html">privacy policy</a>.</p>
       </div>
 
       <div class="qa">
-        <h3>How to delete your data</h3>
-        <p>Delete the app: everything it stored goes with it. There's no account to close and no request to send me, because I never had access to any of it.</p>
-        <div class="aside">
-          <p>Note: deleting the app also erases your history and your stars, permanently. Purchases stay recoverable through “Restore purchases”.</p>
-        </div>
+        <h3>How to delete my data</h3>
+        <p>Delete the app: everything it stored goes with it, including your history and your stars. This is permanent. Your purchases can still be recovered with <strong>Restore purchases</strong>.</p>
+        <p>Deleting the app does not cancel your subscription.</p>
       </div>
 
       <div class="qa">
         <h3>Reporting a bug or suggesting an idea</h3>
-        <p>Both go to the same address. Feature requests get read even when they aren't taken up — Focus stays deliberately small, and every addition has to earn its place.</p>
+        <p>Write to the same address. I read every message.</p>
       </div>
     </div>
 
@@ -500,7 +573,7 @@
     document.getElementById('btn-en').setAttribute('aria-pressed', l === 'en');
     document.documentElement.lang = l;
   }
-  if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+  if (!(navigator.language || '').toLowerCase().startsWith('fr')) setLang('en');
 </script>
 </body>
 </html>
