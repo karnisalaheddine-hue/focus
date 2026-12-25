@@ -441,6 +441,7 @@
     document.getElementById('btn-en').setAttribute('aria-pressed', String(!isFr));
     document.documentElement.setAttribute('lang', lang);
   }
+  if (!(navigator.language || '').toLowerCase().startsWith('fr')) setLang('en');
 </script>
 </body>
 </html>
